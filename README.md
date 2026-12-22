@@ -18,6 +18,12 @@
   <img src="https://img.shields.io/github/downloads/Rohit-Bhai-Youtube/DIPRESSION-Studio-Releases/total?style=for-the-badge&color=3B82F6&labelColor=111218&label=DOWNLOADS" alt="Total Downloads" />
 </a>
 <img src="https://img.shields.io/badge/PLATFORMS-Android%20%7C%20TV%20%7C%20PC-22C55E?style=for-the-badge&labelColor=111218" alt="Platforms" />
+<a href="https://github.com/Rohit-Bhai-Youtube/DIPRESSION-Studio-Releases/stargazers">
+  <img src="https://img.shields.io/github/stars/Rohit-Bhai-Youtube/DIPRESSION-Studio-Releases?style=for-the-badge&color=F59E0B&labelColor=111218&label=STARS" alt="GitHub Stars" />
+</a>
+<a href="https://github.com/Rohit-Bhai-Youtube/DIPRESSION-Studio-Releases/network/members">
+  <img src="https://img.shields.io/github/forks/Rohit-Bhai-Youtube/DIPRESSION-Studio-Releases?style=for-the-badge&color=A855F7&labelColor=111218&label=FORKS" alt="GitHub Forks" />
+</a>
 
 <br />
 
@@ -34,6 +40,18 @@
 </a>
 
 </div>
+
+---
+
+## 🔥 Why D Studio? (5 Apps → 1 Super-App)
+
+| Feature | 5 Separate Apps | **D Studio** |
+| :--- | :---: | :---: |
+| **Storage & Clutter** | Heavy (5 icons) | **1 compact app** |
+| **Design Language** | Mismatched UIs | **Unified Liquid Glass dark mode** |
+| **Updates** | Update 5 times | **1 built-in updater** |
+| **Membership** | Pay separately | **1 Pro plan unlocks everything** |
+| **Multi-Device** | Limited | **Android • Android TV • Windows PC** |
 
 ---
 
@@ -118,8 +136,18 @@ Use the built-in **Feedback** box right on the home screen — we read every mes
 
 <div align="center">
 
+### ⭐ Like D Studio?
+**Give this repo a Star** so more people discover it — and **Share** it with your friends who hate juggling 5 apps!
+
+<a href="https://github.com/Rohit-Bhai-Youtube/DIPRESSION-Studio-Releases/stargazers">
+  <img src="https://img.shields.io/badge/⭐%20Star%20on%20GitHub-Support%20D%20Studio-F59E0B?style=for-the-badge&labelColor=111218" alt="Star on GitHub" />
+</a>
+
+<br /><br />
+
 Made with ❤️ by **Rohit Bhai** • **DIPRESSION Studio**
 
+<sub>Keywords: D Studio, DIPRESSION Studio, Android entertainment app, Android TV APK, Windows PC media hub, all-in-one app, music player, movie player, stories, live TV, comics reader, dark mode APK.</sub><br />
 <sub>All trademarks and third-party media belong to their respective owners. This repository hosts official compiled releases only.</sub>
 
 </div>
